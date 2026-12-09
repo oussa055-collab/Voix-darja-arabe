@@ -10,7 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 void main() => runApp(const DarijaApp());
 
-const kModel = 'gemini-2.5-flash';
+const kModel = 'gemini-3.7-flash';
 
 class Lang {
   final String label;
